@@ -95,7 +95,7 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * StopCluster(cluster, config)
 * TestClusterSettings(config)
 
-## logging.R                                                      Undocumented
+## logging.R                                                      
 * .PrintLogMessage(..., config, domain = NULL, level) 
 * .message(..., config, domain = NULL, appendLF = TRUE)
 * .stop(..., config, call. = TRUE, domain = NULL)

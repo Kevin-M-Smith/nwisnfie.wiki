@@ -1,4 +1,4 @@
-Start a fresh _R_ session. On Ubuntu, you can begin an _R_ session by simply typing `R` in a terminal session. 
+Start a fresh _R_ session. On _Ubuntu_, you can begin an _R_ session by simply typing `R` in a terminal session. 
 
 ```
 R

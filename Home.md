@@ -18,7 +18,7 @@ Currently documentation is only available for exported functions (i.e. function 
 
  In session documentation can be accessed by preceding the function of concern with a `?` mark. 
 ```
-?RunDBDiagnostics
+?RunQuery
 ```
 ##### Tab Completion
 If tab-completion is enabled, hitting the tab twice key after typing, for example, `RunQuery(` should offer a list of the possible arguments. 

@@ -36,7 +36,7 @@ From a terminal:
 
 <hr>
 ### For Developers
-* Building PDF Documentation of Exported Functions
+#### Building PDF Documentation of Exported Functions
 
 From the `nwisnfie` package directory, run:
 ```
@@ -44,13 +44,9 @@ rm inst/etc/man/nwisnfie.pdf
 R CMD Rd2pdf . --output="inst/etc/man/nwisnfie.pdf"
 ```
 
-* To set up a development environment:
-1. Install RStudio
-2. Install the `devtools` package from CRAN
-3. Clone this repository:
-
-```
-git clone https://github.com/Kevin-M-Smith/nwisnfie.git
-```
-
-4. Open the `nwisnfie.Rproj` file in the cloned directory with RStudio.
+#### Set Up a Development Environment:
+   1. Install RStudio
+   2. Install the `devtools` package from CRAN
+   3. Clone this repository:
+      `git clone https://github.com/Kevin-M-Smith/nwisnfie.git`
+   4. Open the `nwisnfie.Rproj` file in the cloned directory with RStudio.

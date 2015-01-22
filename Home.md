@@ -1,7 +1,6 @@
 ### Overview
 <hr>
-### Installation Instructions
-#### Ubuntu Installation
+### Installation Instructions For Ubuntu
 ##### Install and Configure Postgresql
 See [the official postgresql docs](http://www.postgresql.org/docs/manuals/) for details on custom installations. 
 

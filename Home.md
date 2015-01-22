@@ -31,14 +31,26 @@ From a terminal:
 
 <hr>
 ### Function Documentation
-* [Exported Functions PDF](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
+* [Documentation of Exported (Visible) Functions](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
 * [Complete Function Index](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Function-Index)
 
 <hr>
 ### For Developers
-* Building Exported Functions PDF
+* Building PDF Documentation of Exported Functions
+
 From the `nwisnfie` package directory, run:
 ```
 rm inst/etc/man/nwisnfie.pdf
 R CMD Rd2pdf . --output="inst/etc/man/nwisnfie.pdf"
 ```
+
+* To set up a development environment:
+1. Install RStudio
+2. Install the `devtools` package from CRAN
+3. Clone this repository:
+
+```
+git clone https://github.com/Kevin-M-Smith/nwisnfie.git
+```
+
+4. Open the `nwisnfie.Rproj` file in the cloned directory with RStudio.

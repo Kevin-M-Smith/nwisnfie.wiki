@@ -3,10 +3,10 @@ This page lists the files and respective functions in the `nwisnfie` package und
 <hr>
 
 ## all_tables.R
-* DropAllTables(config)       					Undocumented
+* DropAllTables(config)       					__@TODO: Undocumented__
 
 ## bootstrap.R	
-* Bootstrap(config)						Undocumented
+* Bootstrap(config)						__@TODO: Undocumented__
 
 ## database.R
 #### Exported: 
@@ -22,8 +22,8 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .WhichTablesExist(conn, config, quietly = FALSE)
 
 ## debug.R
-* DownloadOneSite(config)              				Undocumented
-* Sample24H(config)						Undocumented
+* DownloadOneSite(config)              			__@TODO: Undocumented__
+* Sample24H(config)					__@TODO: Undocumented__
 
 ## downloaders.R
 * .DownloadAssetsForSites(sites, config)
@@ -48,7 +48,7 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * AssignLogFileToConfig(file, config)
 
 #### Non-Exported Functions
-* .GetAllSites <- function(conn, config)              		Undocumented
+* .GetAllSites <- function(conn, config)              		__@TODO: Undocumented__
 * .ThrowErrorIfFileExists(file)
 
 ## install.R
@@ -100,13 +100,13 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * RepopulateStaticTables(config)
 
 #### Non-Exported Functions
-* .PopulateActiveSites(conn, config)              @TODO Not Implemented
+* .PopulateActiveSites(conn, config)             
 * .PopulateSiteAssetsfunction(conn, config)
 * .PopulateParamCodes(conn, config)
-* .PopulateParamMetadata(conn, config)
+* .PopulateParamMetadata(conn, config)          ____@TODO: Not Implemented__@TODO: Not Implemented__
 * .PopulateSensorMetadata(conn, config)
 * .PopulateSiteMetadata(conn, config)
 
 ## sync.R
 #### Exported Functions
-* SyncDB(config, period)					Undocumented
+* SyncDB(config, period)			 __@TODO Undocumented__

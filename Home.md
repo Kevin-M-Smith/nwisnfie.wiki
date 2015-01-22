@@ -86,7 +86,6 @@ InstallFiles(installDirectory=dir, overwrite = FALSE)
 ```
 
 
-3. 
 <hr>
 ### Common Usage
 

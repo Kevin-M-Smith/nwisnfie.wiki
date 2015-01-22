@@ -24,8 +24,8 @@ Currently documentation is only available for exported functions (i.e. function 
 If tab-completion is enabled, hitting the tab twice key after typing, for example, `RunQuery(` should offer a list of the possible arguments. 
 
 #### Other Documentation
+ * List of Exported Functions __@TODO_
  * [PDF Documentation](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
- * List of Exported Functions __@TODO__
  * [Complete Function Index](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Function-Index)
 
 <hr>

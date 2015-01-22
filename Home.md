@@ -1,6 +1,31 @@
 ### Overview
 
 ### Installation Instructions
+#### Ubuntu Installation
+##### Install and Configure Postgresql
+See [the official installation guide] for details on custom installations. 
+
+For a vanilla install, enter the following in a terminal:
+```
+ sudo apt-get update && apt-get install -y \
+      postgresql postgresql-contrib
+```
+
+##### Install Other Dependencies
+
+From a terminal: 
+```
+sudo apt-get update && apt-get install -y \
+      postgresql libpq-dev libcurl4-gnutls-dev \
+      libxml2-dev netcdf-bin libnetcdf-dev \
+      udunits-bin libudunits2-dev r-base
+```
+
+2. Fire Up _R_
+From a terminal:
+```
+
+```
 
 ### Common Usage
 

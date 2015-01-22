@@ -57,7 +57,7 @@ This page lists the files and respective functions in the `nwisnfie` package und
 
 ## netcdf.R
 #### Exported Functions
-* BuildNetCDF(data, name, config, conn = NULL)
+* BuildNetCDF(data, name, config, conn = NULL)                  __@TODO: Undocumented__
 
 #### Non-Exported Functions
 * .ISO8601ToEpochTime(ISO8601)
@@ -103,7 +103,7 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .PopulateActiveSites(conn, config)             
 * .PopulateSiteAssetsfunction(conn, config)
 * .PopulateParamCodes(conn, config)
-* .PopulateParamMetadata(conn, config)          ____@TODO: Not Implemented__@TODO: Not Implemented__
+* .PopulateParamMetadata(conn, config)          __@TODO: Not Implemented__
 * .PopulateSensorMetadata(conn, config)
 * .PopulateSiteMetadata(conn, config)
 

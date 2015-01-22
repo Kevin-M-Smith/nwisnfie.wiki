@@ -12,18 +12,25 @@
 
 <hr>
 ### Function Documentation
-* In-session Documentation
+Currently documentation is only available for exported functions (i.e. function visible to the user after calling `library(nwisnfie)`. Non-exported functions are used to handle internal operations and are not made available to the user. 
+
+#### In-session Documentation
+
+ In session documentation can be accessed by preceding the function of concern with a `?` mark. 
 ```
-# example
 ?RunDBDiagnostics
 ```
-* [Documentation of Exported (Visible) Functions](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
-* List of Exported Functions __@TODO__
-* [Complete Function Index](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Function-Index)
+##### Tab Completion
+If tab-completion is enabled, hitting the tab twice key after typing, for example, `RunQuery(` should offer a list of the possible arguments. 
+
+#### Other Documentation
+ * [PDF Documentation](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
+ * List of Exported Functions __@TODO__
+ * [Complete Function Index](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Function-Index)
 
 <hr>
 ### For Developers
-#### Building PDF Documentation of Exported Functions
+#### Building PDF Documentation 
 
 From the `nwisnfie` package directory, run:
 ```

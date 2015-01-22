@@ -3,31 +3,34 @@ This page lists the files and respective functions in the `nwisnfie` package und
 
 <hr>
 
-all_tables.R
-  DropAllTables(config)       					Undocumented
+## all_tables.R
+* DropAllTables(config)       					Undocumented
 
-bootstrap.R	
-  Bootstrap(config)						Undocumented
+## bootstrap.R	
+* Bootstrap(config)						Undocumented
 
-database.R
-  RunDBDiagnostics(config)
-  .WhichTablesExist(conn, config, quietly = FALSE)
-  RunQuery(conn, query, config)
-  TestDBConnection(config)
-  StopDBConnection(conn, config)
-  StartDBConnection(config)
-  EnableAutoVacuum(conn, config)
-  DisableAutoVacuum(conn, config)
+## database.R
+#### Exported: 
+* RunDBDiagnostics(config)
+* RunQuery(conn, query, config)
+* TestDBConnection(config)
+* StopDBConnection(conn, config)
+* StartDBConnection(config)
+* EnableAutoVacuum(conn, config)
+* DisableAutoVacuum(conn, config)
 
-debug.R
-  DownloadOneSite(config)              				Undocumented
-  Sample24H(config)						Undocumented
+#### Non-Exported
+* .WhichTablesExist(conn, config, quietly = FALSE)
 
-downloaders.R
-  .DownloadAssetsForSites(sites, config)
-  .DownloadActiveSitesForState(state, config)
+## debug.R
+* DownloadOneSite(config)              				Undocumented
+* Sample24H(config)						Undocumented
 
-  .DownloadDataFromNWIS(sites, 					Undocumented
+## downloaders.R
+* .DownloadAssetsForSites(sites, config)
+* .DownloadActiveSitesForState(state, config)
+
+* .DownloadDataFromNWIS(sites, 					Undocumented
                         params, 
                         startDate = NULL, 
                         endDate = NULL, 
@@ -36,73 +39,84 @@ downloaders.R
                         url = NULL,
                         config)  
 
-   .RetryDownloadDataFromNWIS(config, url)			Undocumented
+* .RetryDownloadDataFromNWIS(config, url)			Undocumented
 
-dynamic_tables.R
-  DropDynamicTables(config)           
-  BuildDynamicTables(config)
-  RebuildDynamicTables(config)
-  .CreateDynamicTables(conn, config)
-  .SetDynamicTriggers(conn, config)
-  .BuildDynamicIndices(conn, config)
-  .CreateStagingTable(conn, config)
-  .SetDataTriggers(conn, config)
-  .BuildDataIndices(conn, config)
+## dynamic_tables.R
+* DropDynamicTables(config)           
+* BuildDynamicTables(config)
+* RebuildDynamicTables(config)
+* .CreateDynamicTables(conn, config)
+* .SetDynamicTriggers(conn, config)
+* .BuildDynamicIndices(conn, config)
+* .CreateStagingTable(conn, config)
+* .SetDataTriggers(conn, config)
+* .BuildDataIndices(conn, config)
 
-helpers.R
-  LoadConfiguration(configFile = "global_config.yaml")
-  AssignLogFileToConfig(file, config)
-  .GetAllSites <- function(conn, config)              		Undocumented
-  .ThrowErrorIfFileExists(file)
+## helpers.R
+#### Exported Functions
+* LoadConfiguration(configFile = "global_config.yaml")
+* AssignLogFileToConfig(file, config)
 
-install.R
-  InstallFiles(installDirectory, overwrite = FALSE)
+#### Non-Exported Functions
+* .GetAllSites <- function(conn, config)              		Undocumented
+* .ThrowErrorIfFileExists(file)
 
-netcdf.R
-BuildNetCDF(data, name, config, conn = NULL)
-.ISO8601ToEpochTime(ISO8601)
-.GetSiteMetadata(conn, config)
-.GetSensorMetadata(conn, config)
-.BuildLayerDim(layers, config)
-.BuildTimeDim(times, config)
-.BuildTimeVar(timeDim, config)
-.BuildSiteMetadataDims(siteMetadata, config)
-.BuildSiteMetadataVars(siteMetadata, siteMetadataDims, layerDim, config)
-.BuildValueVars(params, layerDim, timeDim, config)
-.BuildValidatedVars(params, layerDim, timeDim, config)
-.BuildSensorMetadataDims(params, sensorMetadata, config)
-.BuildSensorMetadataVars(params, sensorMetadataDims, layerDim, config)
-.InitializeNCDF(file, vars, config)
-.BuildPaddedDataTable(times, layers, config)
-.AddTimeVars(ncdf, times, config)
-.AddValueAndValidatedVars(ncdf, padded, data, params, config)
-.AddSensorMetadataVars(ncdf, sensorMetadata, layers, params, config)
-.AddSensorMetadataVars(ncdf, sensorMetadata, layers, params, config)
-.AddSiteMetadataVars(ncdf, siteMetadata, layers, params, config)
-.CloseNetCDF(ncdf, file, config)
+## install.R
+#### Exported Functions
+* InstallFiles(installDirectory, overwrite = FALSE)
 
-parallel.R
-  StartCluster(config)
-  StopCluster(cluster, config)
-  TestClusterSettings(config)
+## netcdf.R
+#### Exported Functions
+* BuildNetCDF(data, name, config, conn = NULL)
 
-rlogging.R                                                      Undocumented
-  .PrintLogMessage(..., config, domain = NULL, level) 
-  .message(..., config, domain = NULL, appendLF = TRUE)
-  .stop(..., config, call. = TRUE, domain = NULL)
-  .warning(..., config, call. = TRUE, immediate. = FALSE, domain = NULL)
+#### Non-Exported Functions
+* .ISO8601ToEpochTime(ISO8601)
+* .GetSiteMetadata(conn, config)
+* .GetSensorMetadata(conn, config)
+* .BuildLayerDim(layers, config)
+* .BuildTimeDim(times, config)
+* .BuildTimeVar(timeDim, config)
+* .BuildSiteMetadataDims(siteMetadata, config)
+* .BuildSiteMetadataVars(siteMetadata, siteMetadataDims, layerDim, config)
+* .BuildValueVars(params, layerDim, timeDim, config)
+* .BuildValidatedVars(params, layerDim, timeDim, config)
+* .BuildSensorMetadataDims(params, sensorMetadata, config)
+* .BuildSensorMetadataVars(params, sensorMetadataDims, layerDim, config)
+* .InitializeNCDF(file, vars, config)
+* .BuildPaddedDataTable(times, layers, config)
+* .AddTimeVars(ncdf, times, config)
+* .AddValueAndValidatedVars(ncdf, padded, data, params, config)
+* .AddSensorMetadataVars(ncdf, sensorMetadata, layers, params, config)
+* .AddSensorMetadataVars(ncdf, sensorMetadata, layers, params, config)
+* .AddSiteMetadataVars(ncdf, siteMetadata, layers, params, config)
+* .CloseNetCDF(ncdf, file, config)
 
-static_tables.R
-  PopulateStaticTables(config)
-  DropStaticTables(config)
-  WhichStaticTablesExist(config)
-  RepopulateStaticTables(config)
-  .PopulateActiveSites(conn, config)              @TODO Not Implemented
-  .PopulateSiteAssetsfunction(conn, config)
-  .PopulateParamCodes(conn, config)
-  .PopulateParamMetadata(conn, config)
-  .PopulateSensorMetadata(conn, config)
-  .PopulateSiteMetadata(conn, config)
+## parallel.R
+* StartCluster(config)
+* StopCluster(cluster, config)
+* TestClusterSettings(config)
 
-sync.R
-  SyncDB(config, period)					Undocumented
+## rlogging.R                                                      Undocumented
+* .PrintLogMessage(..., config, domain = NULL, level) 
+* .message(..., config, domain = NULL, appendLF = TRUE)
+* .stop(..., config, call. = TRUE, domain = NULL)
+* .warning(..., config, call. = TRUE, immediate. = FALSE, domain = NULL)
+
+## static_tables.R
+#### Exported Functions
+* PopulateStaticTables(config)
+* DropStaticTables(config)
+* WhichStaticTablesExist(config)
+* RepopulateStaticTables(config)
+
+#### Non-Exported Functions
+* .PopulateActiveSites(conn, config)              @TODO Not Implemented
+* .PopulateSiteAssetsfunction(conn, config)
+* .PopulateParamCodes(conn, config)
+* .PopulateParamMetadata(conn, config)
+* .PopulateSensorMetadata(conn, config)
+* .PopulateSiteMetadata(conn, config)
+
+## sync.R
+#### Exported Functions
+* SyncDB(config, period)					Undocumented

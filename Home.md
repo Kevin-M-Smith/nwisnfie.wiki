@@ -12,7 +12,13 @@
 
 <hr>
 ### Function Documentation
+* In-session Documentation
+```
+# example
+?RunDBDiagnostics
+```
 * [Documentation of Exported (Visible) Functions](https://github.com/Kevin-M-Smith/nwisnfie/raw/master/inst/etc/man/nwisnfie.pdf)
+* List of Exported Functions __@TODO__
 * [Complete Function Index](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Function-Index)
 
 <hr>

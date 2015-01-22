@@ -28,17 +28,8 @@ This page lists the files and respective functions in the `nwisnfie` package und
 ## downloaders.R
 * .DownloadAssetsForSites(sites, config)
 * .DownloadActiveSitesForState(state, config)
-
-* .DownloadDataFromNWIS(sites, 					Undocumented
-                        params, 
-                        startDate = NULL, 
-                        endDate = NULL, 
-                        period = NULL, 
-                        offset = NULL,
-                        url = NULL,
-                        config)  
-
-* .RetryDownloadDataFromNWIS(config, url)			Undocumented
+* .DownloadDataFromNWIS(sites,params, startDate = NULL, endDate = NULL, period = NULL, offset = NULL, url = NULL, config)  
+* .RetryDownloadDataFromNWIS(config, url)			
 
 ## dynamic_tables.R
 * DropDynamicTables(config)           

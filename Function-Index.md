@@ -5,10 +5,10 @@ This page lists the files and respective functions in the `nwisnfie` package und
 ## [all_tables.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/all_tables.R)
 * DropAllTables(config)       					__@TODO: Undocumented__
 
-## bootstrap.R	
+## [bootstrap.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/bootstrap.R)
 * Bootstrap(config)						__@TODO: Undocumented__
 
-## database.R
+## [database.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/database.R)
 #### Exported: 
 * RunDBDiagnostics(config)
 * RunQuery(conn, query, config)
@@ -21,17 +21,17 @@ This page lists the files and respective functions in the `nwisnfie` package und
 #### Non-Exported
 * .WhichTablesExist(conn, config, quietly = FALSE)
 
-## debug.R
+## [debug.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/debug.R)
 * DownloadOneSite(config)              			__@TODO: Undocumented__
 * Sample24H(config)					__@TODO: Undocumented__
 
-## downloaders.R
+## [downloaders.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/downloaders.R)
 * .DownloadAssetsForSites(sites, config)
 * .DownloadActiveSitesForState(state, config)
 * .DownloadDataFromNWIS(sites, params, startDate = NULL, endDate = NULL, period = NULL, offset = NULL, url = NULL, config)  
 * .RetryDownloadDataFromNWIS(config, url)			
 
-## dynamic_tables.R
+## [dynamic_tables.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/dynamic_tables.R)
 * DropDynamicTables(config)           
 * BuildDynamicTables(config)
 * RebuildDynamicTables(config)
@@ -42,7 +42,7 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .SetDataTriggers(conn, config)
 * .BuildDataIndices(conn, config)
 
-## helpers.R
+## [helpers.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/helpers.R)
 #### Exported Functions
 * LoadConfiguration(configFile = "global_config.yaml")
 * AssignLogFileToConfig(file, config)
@@ -51,11 +51,11 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .GetAllSites <- function(conn, config)              		__@TODO: Undocumented__
 * .ThrowErrorIfFileExists(file)
 
-## install.R
+## [install.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/install.R)
 #### Exported Functions
 * InstallFiles(installDirectory, overwrite = FALSE)
 
-## netcdf.R
+## [netcdf.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/netcdf.R)
 #### Exported Functions
 * BuildNetCDF(data, name, config, conn = NULL)                  __@TODO: Undocumented__
 
@@ -81,18 +81,18 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .AddSiteMetadataVars(ncdf, siteMetadata, layers, params, config)
 * .CloseNetCDF(ncdf, file, config)
 
-## parallel.R
+## [parallel.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/parallel.R)
 * StartCluster(config)
 * StopCluster(cluster, config)
 * TestClusterSettings(config)
 
-## logging.R                                                      
+## [logging.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/logging.R)                                                      
 * .PrintLogMessage(..., config, domain = NULL, level) 
 * .message(..., config, domain = NULL, appendLF = TRUE)
 * .stop(..., config, call. = TRUE, domain = NULL)
 * .warning(..., config, call. = TRUE, immediate. = FALSE, domain = NULL)
 
-## static_tables.R
+## [static_tables.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/static_tables.R)
 #### Exported Functions
 * PopulateStaticTables(config)
 * DropStaticTables(config)
@@ -107,6 +107,6 @@ This page lists the files and respective functions in the `nwisnfie` package und
 * .PopulateSensorMetadata(conn, config)
 * .PopulateSiteMetadata(conn, config)
 
-## sync.R
+## [sync.R](https://github.com/Kevin-M-Smith/nwisnfie/tree/master/R/sync.R)
 #### Exported Functions
 * SyncDB(config, period)			 __@TODO Undocumented__

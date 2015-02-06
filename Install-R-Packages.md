@@ -59,5 +59,6 @@ install_github("Kevin-M-Smith/nwisnfie")
 
 #### Windows 
 * [Download ncdf4_1.9.tar.gz](http://cirrus.ucsd.edu/~pierce/ncdf/)
-* 
-* http://cirrus.ucsd.edu/~pierce/ncdf/
+* Open a fresh R session. Follow the Packages menu to "Install Packages from Local Zip File" and select ncdf4_1.9.tar.gz.
+
+![](http://genetics.emory.edu/labs/epstein/software/BiasedUrn/R-console-packages-local.png)

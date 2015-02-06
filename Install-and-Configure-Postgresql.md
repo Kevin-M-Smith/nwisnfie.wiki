@@ -7,7 +7,7 @@ For a vanilla install on __Ubuntu__ enter the following in a terminal session:
       postgresql postgresql-contrib
 ```
 
-#### On Microsoft Windows
+#### On Microsoft Windows
 A graphical installer for Windows is available [here](http://www.postgresql.org/download/windows/). 
 
 #### On Apple OSX

@@ -6,3 +6,13 @@ sudo apt-get update && sudo apt-get install -y \
       libxml2-dev netcdf-bin libnetcdf-dev \
       udunits-bin libudunits2-dev r-base
 ```
+
+#### On Microsoft Windows
+* (Download and Install R)[http://cran.r-project.org/bin/windows/base/]
+* 
+
+#### On Apple OSX
+A graphical installer for OSX is available [here](http://postgresapp.com). 
+
+<hr>
+#### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)

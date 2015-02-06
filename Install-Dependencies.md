@@ -8,7 +8,7 @@ sudo apt-get update && sudo apt-get install -y \
 ```
 
 #### On Microsoft Windows
-* (Download and Install R)[http://cran.r-project.org/bin/windows/base/]
+* [Download and Install R](http://cran.r-project.org/bin/windows/base/)
 * 
 
 #### On Apple OSX

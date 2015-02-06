@@ -1,3 +1,4 @@
+#### Ubuntu
 Start a fresh _R_ session. On __Ubuntu__, you can begin an _R_ session by simply typing `R` in a terminal session. 
 
 ```
@@ -55,3 +56,8 @@ library(devtools)
 install_github("Kevin-M-Smith/pryr")
 install_github("Kevin-M-Smith/nwisnfie")
 ```
+
+#### Windows 
+* [Download ncdf4_1.9.tar.gz](http://cirrus.ucsd.edu/~pierce/ncdf/)
+* 
+* http://cirrus.ucsd.edu/~pierce/ncdf/

@@ -14,4 +14,4 @@ A graphical installer for Windows is available [here](http://www.postgresql.org/
 A graphical installer for OSX is available [here](http://postgresapp.com). 
 
 <hr>
-#### Next: [2. Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
+#### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)

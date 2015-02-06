@@ -9,10 +9,9 @@ sudo apt-get update && sudo apt-get install -y \
 
 #### On Microsoft Windows
 * [Download and Install R](http://cran.r-project.org/bin/windows/base/)
-* 
-
-#### On Apple OSX
-A graphical installer for OSX is available [here](http://postgresapp.com). 
+* [Download and Install Rtools](http://cran.r-project.org/bin/windows/Rtools/)
+* [Download and Install netCDF-C Libraries](http://www.unidata.ucar.edu/software/netcdf/docs/winbin.html)
 
 <hr>
+#### << Prev: [Install PostgreSQL]
 #### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)

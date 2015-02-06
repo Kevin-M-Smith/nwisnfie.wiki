@@ -7,4 +7,4 @@ InstallFiles(installDirectory=dir, overwrite = FALSE)
 ```
 
 #### Windows
-Paths must be _escaped_ with '\'. (e.g. path\\to\\dir)
+Paths must be _escaped_ with '\'. (e.g. ```path\\to\\dir```)

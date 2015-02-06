@@ -63,3 +63,7 @@ install_github("Kevin-M-Smith/nwisnfie")
 * Refer to Ubuntu instructions above to complete R package installation. 
 
 ![](http://genetics.emory.edu/labs/epstein/software/BiasedUrn/R-console-packages-local.png)
+
+<hr>
+#### << Prev: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
+#### >> Next: [Install R Packages](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-R-Packages)

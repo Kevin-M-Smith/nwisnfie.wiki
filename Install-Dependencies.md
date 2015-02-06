@@ -13,5 +13,5 @@ sudo apt-get update && sudo apt-get install -y \
 * [Download and Install netCDF-C Libraries](http://www.unidata.ucar.edu/software/netcdf/docs/winbin.html)
 
 <hr>
-#### << Prev: [Install PostgreSQL]
+#### << Prev: [Install and Configure Postgresql](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-and-Configure-Postgresql)
 #### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)

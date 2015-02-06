@@ -5,3 +5,6 @@ Choose a directory where the configuration file and scripts should reside. In th
 library(nwisnfie)
 InstallFiles(installDirectory=dir, overwrite = FALSE)
 ```
+
+#### Windows
+Paths must be _escaped_ with '\'. (e.g. path\\to\\dir)

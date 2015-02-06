@@ -66,4 +66,4 @@ install_github("Kevin-M-Smith/nwisnfie")
 
 <hr>
 #### << Prev: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
-#### >> Next: [Install R Packages](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-R-Packages)
+#### >> Next: [Final Installation and Configuration](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Final-Installation-and-Configuration)

@@ -14,4 +14,4 @@ sudo apt-get update && sudo apt-get install -y \
 
 <hr>
 #### << Prev: [Install and Configure Postgresql](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-and-Configure-Postgresql)
-#### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
+#### >> Next: [Install R Packages](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-R-Packages)

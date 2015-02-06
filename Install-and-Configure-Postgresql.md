@@ -6,3 +6,9 @@ For a vanilla install on __Ubuntu__ enter the following in a terminal session:
  sudo apt-get update && sudo apt-get install -y \
       postgresql postgresql-contrib
 ```
+
+#### On Microsoft Windows
+A graphical installer for Windows is available [here](http://www.postgresql.org/download/windows/). 
+
+#### On Apple OSX
+A graphical installer for OSX is available [here](http://postgresapp.com). 

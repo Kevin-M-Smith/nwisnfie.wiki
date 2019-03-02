@@ -65,5 +65,6 @@ install_github("Kevin-M-Smith/nwisnfie")
 ![](http://genetics.emory.edu/labs/epstein/software/BiasedUrn/R-console-packages-local.png)
 
 <hr>
+
 #### << Prev: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
 #### >> Next: [Final Installation and Configuration](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Final-Installation-and-Configuration)

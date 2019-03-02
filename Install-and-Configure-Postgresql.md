@@ -11,4 +11,5 @@ For a vanilla install on __Ubuntu__ enter the following in a terminal session:
 A graphical installer for Windows is available [here](http://www.postgresql.org/download/windows/). 
 
 <hr>
+
 #### >> Next: [Install Dependencies](https://github.com/Kevin-M-Smith/nwisnfie/wiki/Install-Dependencies)
